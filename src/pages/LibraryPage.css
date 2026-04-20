@@ -1,0 +1,41 @@
+/* ============================================================================
+   LibraryPage Styles
+   ============================================================================ */
+
+.library-container {
+  padding-top: var(--space-6);
+  padding-bottom: var(--space-12);
+}
+
+.library-header {
+  margin-bottom: var(--space-8);
+  animation: fadeInUp 0.5s ease-out;
+}
+
+.library-header h1 {
+  font-size: var(--text-2xl);
+  margin-bottom: var(--space-2);
+}
+
+.library-grid {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.library-card-wrapper {
+  animation: fadeInUp 0.5s ease-out both;
+}
+
+/* Two-column on desktop */
+@media (min-width: 1024px) {
+  .library-container {
+    padding-top: var(--space-10);
+  }
+
+  .library-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-5);
+  }
+}

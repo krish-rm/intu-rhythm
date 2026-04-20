@@ -1,0 +1,34 @@
+/* ============================================================================
+   FrequencyMeter Styles
+   ============================================================================ */
+
+.frequency-meter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-3) var(--space-4);
+  transition: all 0.5s ease;
+}
+
+.frequency-meter.silence {
+  opacity: 0.4;
+}
+
+.frequency-meter-left {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.frequency-value {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: var(--text-lg);
+  font-weight: 600;
+  transition: color 0.5s ease;
+}
+
+.frequency-band {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  font-weight: 500;
+}

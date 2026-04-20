@@ -1,0 +1,50 @@
+/* ============================================================================
+   StreakCalendar Styles
+   ============================================================================ */
+
+.streak-calendar {
+  display: flex;
+  gap: var(--space-2);
+}
+
+.streak-labels {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding-top: 0;
+}
+
+.streak-label {
+  height: 14px;
+  font-size: 10px;
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  line-height: 1;
+}
+
+.streak-grid {
+  display: flex;
+  gap: 3px;
+  overflow-x: auto;
+  flex: 1;
+}
+
+.streak-column {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.streak-cell {
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+  transition: all 0.2s ease;
+  animation: fadeIn 0.3s ease-out both;
+}
+
+.streak-cell:hover {
+  transform: scale(1.4);
+  outline: 1px solid var(--border-active);
+}

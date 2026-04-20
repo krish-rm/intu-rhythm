@@ -1,0 +1,57 @@
+/* ============================================================================
+   PhaseTimeline Styles
+   ============================================================================ */
+
+.phase-timeline {
+  padding: var(--space-3) var(--space-4);
+}
+
+.phase-timeline-bar {
+  display: flex;
+  height: 8px;
+  border-radius: var(--radius-full);
+  overflow: hidden;
+  gap: 2px;
+  margin-bottom: var(--space-2);
+}
+
+.phase-segment {
+  position: relative;
+  background: var(--bg-void);
+  border-radius: 2px;
+  overflow: hidden;
+  min-width: 3px;
+}
+
+.phase-segment.silence {
+  background: rgba(71, 85, 105, 0.3);
+}
+
+.phase-fill {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  border-radius: 2px;
+  transition: width 1s linear;
+}
+
+.phase-labels {
+  display: flex;
+  overflow: hidden;
+}
+
+.phase-label {
+  font-size: 9px;
+  color: var(--text-muted);
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  padding: 0 2px;
+}
+
+.phase-label.active {
+  color: var(--text-secondary);
+  font-weight: 500;
+}

@@ -1,0 +1,48 @@
+/* ============================================================================
+   SessionTimer Styles
+   ============================================================================ */
+
+.session-timer {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.session-timer-countdown {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  animation: pulse 1s ease-in-out infinite;
+  line-height: 1;
+}
+
+.session-timer-cue {
+  font-size: var(--text-lg);
+  color: var(--text-secondary);
+  font-weight: 300;
+  letter-spacing: 0.05em;
+  min-height: 28px;
+  animation: fadeIn 0.5s ease;
+  transition: opacity 0.5s ease;
+}
+
+.session-timer.silence .session-timer-cue {
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+.session-timer-time {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: var(--text-hero);
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+.session-timer.silence .session-timer-time {
+  opacity: 0.3;
+}

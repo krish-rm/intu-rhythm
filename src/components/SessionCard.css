@@ -1,0 +1,119 @@
+/* ============================================================================
+   SessionCard Styles
+   ============================================================================ */
+
+.session-card {
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  padding: 0;
+}
+
+.session-card:hover:not(.locked) {
+  transform: scale(1.02);
+  box-shadow: 0 0 30px rgba(255, 255, 255, 0.05);
+}
+
+.session-card:active:not(.locked) {
+  transform: scale(0.98);
+}
+
+.session-card.locked {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.session-card-accent {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  opacity: 0.8;
+}
+
+.session-card:hover:not(.locked) .session-card-accent {
+  opacity: 1;
+  box-shadow: 0 0 20px var(--card-accent);
+}
+
+.session-card-content {
+  padding: var(--space-6);
+}
+
+.session-card-header {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-4);
+  margin-bottom: var(--space-4);
+}
+
+.session-card-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-md);
+  background: rgba(255, 255, 255, 0.05);
+  flex-shrink: 0;
+}
+
+.session-card-meta {
+  flex: 1;
+}
+
+.session-card-title {
+  font-size: var(--text-xl);
+  font-weight: 600;
+  margin-bottom: var(--space-1);
+}
+
+.session-card-subtitle {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+
+.session-card-description {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin-bottom: var(--space-4);
+}
+
+.session-card-details {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+  margin-bottom: var(--space-5);
+  text-transform: capitalize;
+}
+
+.session-card-dot {
+  opacity: 0.5;
+}
+
+.session-card-action {
+  display: flex;
+  align-items: center;
+}
+
+.session-card-locked {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+}
+
+/* Compact variant for Home page */
+.session-card.compact .session-card-content {
+  padding: var(--space-5);
+}
+
+.session-card.compact .session-card-description {
+  display: none;
+}

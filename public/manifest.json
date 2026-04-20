@@ -1,0 +1,10 @@
+{
+  "name": "intu-rhythm",
+  "short_name": "intu-rhythm",
+  "description": "Somatic entrainment & wellness web application — frequency-driven breathing, HRV coherence training, and guided meditation.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#08080c",
+  "theme_color": "#08080c",
+  "icons": []
+}

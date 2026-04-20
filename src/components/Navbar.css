@@ -1,0 +1,46 @@
+/* ============================================================================
+   Navbar Styles
+   ============================================================================ */
+
+.navbar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  background: rgba(15, 17, 23, 0.95);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-top: 1px solid var(--border-subtle);
+  z-index: 50;
+  padding: 0 var(--space-4);
+}
+
+.navbar-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: var(--space-2) var(--space-4);
+  color: var(--text-muted);
+  transition: all 0.3s ease;
+  border-radius: var(--radius-md);
+  min-width: 64px;
+}
+
+.navbar-item:hover {
+  color: var(--text-secondary);
+}
+
+.navbar-item.active {
+  color: var(--cyan-400);
+}
+
+.navbar-label {
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}
